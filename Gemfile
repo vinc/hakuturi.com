@@ -13,7 +13,7 @@ gem "pg", ">= 0.18", "< 2.0"
 gem "puma", "~> 6.0"
 gem "sass-rails", "~> 6.0"
 gem "turbolinks", "~> 5"
-gem "uglifier", ">= 1.3.0"
+gem "terser"
 
 group :development, :test do
   gem "byebug"
