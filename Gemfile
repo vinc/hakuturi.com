@@ -10,7 +10,7 @@ gem "sprockets-rails"
 gem "bootsnap", ">= 1.1.0", require: false
 gem "jbuilder", "~> 2.5"
 gem "pg", ">= 0.18", "< 2.0"
-gem "puma", "~> 6.0"
+gem "puma", "~> 7.2"
 gem "sass-rails", "~> 6.0"
 gem "turbolinks", "~> 5"
 gem "terser"
@@ -22,7 +22,7 @@ end
 group :development do
   gem "annotate"
   gem "listen", "~> 3.3"
-  gem "rubocop"
+  gem "rubocop", require: false
   gem "spring"
   gem "web-console", ">= 4.1.0"
 end
