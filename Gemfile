@@ -14,6 +14,7 @@ gem "puma", "~> 7.2"
 gem "sass-rails", "~> 6.0"
 gem "turbolinks", "~> 5"
 gem "terser"
+gem "json", "~> 2.21" # json 3 drops quirks_mode, still used by Rails 7.0
 
 group :development, :test do
   gem "byebug"
